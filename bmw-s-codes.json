@@ -1,0 +1,583 @@
+{
+  "source": "https://airbmw.ru/kody-opcij-bmw",
+  "count": 72,
+  "disclaimer": "Independent reference dataset. Not affiliated with BMW AG.",
+  "codes": [
+    {
+      "s_code": "S337A",
+      "air_code": "0337",
+      "category": "msport",
+      "title_ru": "Спортивный пакет M (M Sport)",
+      "title_en": "M Sport Package",
+      "description": "Главный код заводского M-пакета: бамперы, пороги, накладки, M-руль и спортивная настройка. Если его нет в AIR, обвес доустановлен позже."
+    },
+    {
+      "s_code": "S33BA",
+      "air_code": "033B",
+      "category": "msport",
+      "title_ru": "Пакет M Sport Pro",
+      "title_en": "M Sport Package Pro",
+      "description": "Расширенный M-пакет на свежих G-сериях: M-тормоза с красными/синими суппортами, ремни с M-строчкой, тёмная оптика Shadow Line и спортивный выхлоп."
+    },
+    {
+      "s_code": "S715A",
+      "air_code": "0715",
+      "category": "msport",
+      "title_ru": "Аэродинамический комплект M",
+      "title_en": "M Aerodynamics Package",
+      "description": "Заводской аэродинамический обвес M (передний и задний бамперы, накладки порогов). Всегда входит в заводской S337A."
+    },
+    {
+      "s_code": "S710A",
+      "air_code": "0710",
+      "category": "msport",
+      "title_ru": "Кожаное рулевое колесо M",
+      "title_en": "M Leather Steering Wheel",
+      "description": "Трёхспицевый утолщённый руль M с мягкой кожей и подрулевыми лепестками — одна из самых часто доустанавливаемых опций на вторичке."
+    },
+    {
+      "s_code": "S760A",
+      "air_code": "0760",
+      "category": "msport",
+      "title_ru": "Глянцевая отделка Shadow Line",
+      "title_en": "High-Gloss Shadow Line",
+      "description": "Чёрные глянцевые окантовки окон вместо хрома. Заводская отделка служит дольше перекрашенного или оклеенного плёнкой хрома."
+    },
+    {
+      "s_code": "S7M9A",
+      "air_code": "07M9",
+      "category": "msport",
+      "title_ru": "Расширенная отделка Shadow Line",
+      "title_en": "Individual High-Gloss Shadow Line Extended",
+      "description": "Чёрная глянцевая решётка радиатора, патрубки выхлопа и декоративные элементы кузова с завода."
+    },
+    {
+      "s_code": "S775A",
+      "air_code": "0775",
+      "category": "msport",
+      "title_ru": "Потолок цвета антрацит",
+      "title_en": "Anthracite Headliner",
+      "description": "Тёмная обивка потолка и стоек салона (чёрный потолок). Обязательный спутник заводского M Sport."
+    },
+    {
+      "s_code": "S3DNA",
+      "air_code": "03DN",
+      "category": "msport",
+      "title_ru": "Подсветка решётки радиатора Iconic Glow",
+      "title_en": "BMW Kidney Iconic Glow",
+      "description": "Заводская LED-подсветка контура «ноздрей» на X5, X6, X7, 5 и 7 сериях."
+    },
+    {
+      "s_code": "S3ACA",
+      "air_code": "03AC",
+      "category": "msport",
+      "title_ru": "Электроскладной фаркоп",
+      "title_en": "Trailer Tow Hitch",
+      "description": "Заводское тягово-сцепное устройство с электроприводом и усиленным охлаждением. Повод внимательнее оценить нагрузку на АКПП и раздатку."
+    },
+    {
+      "s_code": "S3MCA",
+      "air_code": "03MC",
+      "category": "msport",
+      "title_ru": "Рейлинги крыши Shadow Line",
+      "title_en": "Individual Roof Rails High-Gloss Shadow Line",
+      "description": "Чёрные глянцевые рейлинги на крыше для кроссоверов X-серии и универсалов Touring."
+    },
+    {
+      "s_code": "S2VRA",
+      "air_code": "02VR",
+      "category": "chassis",
+      "title_ru": "Двухосная пневмоподвеска",
+      "title_en": "2-Axle Air Suspension",
+      "description": "Пневмобаллоны на передней и задней осях с регулировкой клиренса (X5 G05, X6 G06, X7 G07, 7 серия). Сильно повышает комфорт и ликвидность."
+    },
+    {
+      "s_code": "S2VHA",
+      "air_code": "02VH",
+      "category": "chassis",
+      "title_ru": "Интегральное активное рулевое управление",
+      "title_en": "Integral Active Steering",
+      "description": "Подруливающая задняя ось: уменьшает радиус разворота в городе и повышает устойчивость на трассе на 5, 7, X5, X6 и X7."
+    },
+    {
+      "s_code": "S2VWA",
+      "air_code": "02VW",
+      "category": "chassis",
+      "title_ru": "Адаптивная M-подвеска Professional",
+      "title_en": "Adaptive M Suspension Professional",
+      "description": "Топовая пружинная подвеска с активными стабилизаторами поперечной устойчивости и интегральным рулевым управлением."
+    },
+    {
+      "s_code": "S2VSA",
+      "air_code": "02VS",
+      "category": "chassis",
+      "title_ru": "Подвеска Executive Drive Pro",
+      "title_en": "Executive Drive Pro",
+      "description": "Активное подавление кренов с электромеханическими стабилизаторами и сканированием дороги камерой (7 серия, X7)."
+    },
+    {
+      "s_code": "S2VFA",
+      "air_code": "02VF",
+      "category": "chassis",
+      "title_ru": "Адаптивная M-подвеска",
+      "title_en": "Adaptive M Chassis",
+      "description": "Электронно-управляемые амортизаторы с переключением жёсткости в режимах Comfort / Sport."
+    },
+    {
+      "s_code": "S704A",
+      "air_code": "0704",
+      "category": "chassis",
+      "title_ru": "Спортивная подвеска M",
+      "title_en": "M Sports Suspension",
+      "description": "Пассивная заниженная на 10 мм и более жёсткая подвеска M без электронной регулировки жёсткости."
+    },
+    {
+      "s_code": "S2NHA",
+      "air_code": "02NH",
+      "category": "chassis",
+      "title_ru": "Спортивные тормоза M",
+      "title_en": "M Sport Brakes",
+      "description": "Увеличенные тормозные диски и фиксированные многопоршневые суппорты M (синие или красные). Важно при подборе дисков и колодок."
+    },
+    {
+      "s_code": "S2T4A",
+      "air_code": "02T4",
+      "category": "chassis",
+      "title_ru": "Спортивный дифференциал M",
+      "title_en": "M Sport Differential",
+      "description": "Электронно-управляемая блокировка заднего дифференциала — ценится на M340i, M440i, M550i, X3/X4 M40i и X5/X6 M50i."
+    },
+    {
+      "s_code": "S2TBA",
+      "air_code": "02TB",
+      "category": "chassis",
+      "title_ru": "Спортивная АКПП Steptronic",
+      "title_en": "Sport Automatic Transmission",
+      "description": "Автоматическая коробка ZF 8HP со спортивной прошивкой, функцией Launch Control и подрулевыми лепестками."
+    },
+    {
+      "s_code": "S223A",
+      "air_code": "0223",
+      "category": "chassis",
+      "title_ru": "Адаптивная подвеска (EDC)",
+      "title_en": "Adaptive Suspension / Electronic Damper Control",
+      "description": "Комфортная подвеска с электронно-регулируемыми амортизаторами. Дороже в замене, чем обычные стойки, но комфортнее на неровностях."
+    },
+    {
+      "s_code": "S5AZA",
+      "air_code": "05AZ",
+      "category": "light",
+      "title_ru": "Лазерные фары BMW Laserlight",
+      "title_en": "BMW Laserlicht",
+      "description": "Топовая оптика с синими акцентами внутри фары и дальним светом до 600 м. Очень дорогая деталь — сверяйте наличие с завода в AIR."
+    },
+    {
+      "s_code": "S552A",
+      "air_code": "0552",
+      "category": "light",
+      "title_ru": "Адаптивные светодиодные фары",
+      "title_en": "Adaptive LED Headlight",
+      "description": "Матричные поворотные LED-фары с вырезанием встречного транспорта (в паре с S5AC)."
+    },
+    {
+      "s_code": "S5ACA",
+      "air_code": "05AC",
+      "category": "light",
+      "title_ru": "Автоматический дальний свет",
+      "title_en": "High-Beam Assistant",
+      "description": "Автоматическое переключение и вырезание встречных машин камерой KAFAS под лобовым стеклом."
+    },
+    {
+      "s_code": "S402A",
+      "air_code": "0402",
+      "category": "light",
+      "title_ru": "Панорамная стеклянная крыша",
+      "title_en": "Panorama Glass Roof",
+      "description": "Полноразмерный сдвижной стеклянный люк с электрошторкой."
+    },
+    {
+      "s_code": "S407A",
+      "air_code": "0407",
+      "category": "light",
+      "title_ru": "Панорамная крыша Sky Lounge",
+      "title_en": "Panorama Glass Roof Sky Lounge",
+      "description": "Панорамная крыша со встроенной графической LED-подсветкой стекла в тон атмосферной подсветке салона."
+    },
+    {
+      "s_code": "S3KAA",
+      "air_code": "03KA",
+      "category": "light",
+      "title_ru": "Акустически комфортное остекление",
+      "title_en": "Acoustic Comfort Glazing",
+      "description": "Двойные шумоизолирующие стёкла (триплекс) на передних дверях и лобовом — заметно снижают шум ветра и дороги на трассе."
+    },
+    {
+      "s_code": "S420A",
+      "air_code": "0420",
+      "category": "light",
+      "title_ru": "Заводская тонировка задней полусферы",
+      "title_en": "Sun Protection Glazing",
+      "description": "Заводское затемнение задних боковых и заднего стёкол в массе стекла (без плёнки)."
+    },
+    {
+      "s_code": "S5AUA",
+      "air_code": "05AU",
+      "category": "assist",
+      "title_ru": "Ассистент вождения Professional",
+      "title_en": "Driving Assistant Professional",
+      "description": "Топовый пакет автопилота BMW: активный круиз-контроль с радаром, удержание по центру полосы, подруливание в пробках и смена полосы."
+    },
+    {
+      "s_code": "S5ASA",
+      "air_code": "05AS",
+      "category": "assist",
+      "title_ru": "Ассистент вождения (базовый)",
+      "title_en": "Driving Assistant",
+      "description": "Контроль слепых зон, предупреждение о сходе с полосы и столкновении — без активного радара удержания дистанции (в отличие от S5AU)."
+    },
+    {
+      "s_code": "S5DNA",
+      "air_code": "05DN",
+      "category": "assist",
+      "title_ru": "Ассистент парковки Plus (камеры 360°)",
+      "title_en": "Parking Assistance System Plus",
+      "description": "Круговой обзор 360° (Surround View), 3D-вид вокруг автомобиля, автопарковщик и ассистент движения задним ходом."
+    },
+    {
+      "s_code": "S5DWA",
+      "air_code": "05DW",
+      "category": "assist",
+      "title_ru": "Ассистент парковки Professional",
+      "title_en": "Parking Assistant Professional",
+      "description": "Продвинутый парковщик свежих моделей (G60, G70, G05/G07 LCI) с запоминанием манёвров до 200 м и управлением со смартфона."
+    },
+    {
+      "s_code": "S5DFA",
+      "air_code": "05DF",
+      "category": "assist",
+      "title_ru": "Активный круиз-контроль с Stop&Go",
+      "title_en": "Active Cruise Control + Stop&Go",
+      "description": "Радарный круиз-контроль с полной остановкой и троганием в пробке (часто встречается на F- и ранних G-сериях)."
+    },
+    {
+      "s_code": "S6UKA",
+      "air_code": "06UK",
+      "category": "assist",
+      "title_ru": "Система ночного видения Night Vision",
+      "title_en": "Night Vision with Person Recognition",
+      "description": "Тепловизор в решётке радиатора с распознаванием пешеходов и животных. Очень дорогая камера при замене после ДТП."
+    },
+    {
+      "s_code": "S6DRA",
+      "air_code": "06DR",
+      "category": "assist",
+      "title_ru": "Встроенный видеорегистратор Drive Recorder",
+      "title_en": "BMW Drive Recorder",
+      "description": "Штатная запись видео со всех 4 камер кругового обзора до 40 секунд вокруг момента ДТП или по кнопке."
+    },
+    {
+      "s_code": "S302A",
+      "air_code": "0302",
+      "category": "assist",
+      "title_ru": "Заводская охранная сигнализация",
+      "title_en": "Alarm System",
+      "description": "Штатная сигнализация с датчиком объёма салона и наклона кузова."
+    },
+    {
+      "s_code": "S8TFA",
+      "air_code": "08TF",
+      "category": "assist",
+      "title_ru": "Активная защита пешеходов",
+      "title_en": "Active Pedestrian Protection",
+      "description": "Пиропатроны подъёма капота при наезде на пешехода — часто срабатывают даже при лёгком ударе в передний бампер."
+    },
+    {
+      "s_code": "S6F1A",
+      "air_code": "06F1",
+      "category": "audio",
+      "title_ru": "Аудиосистема Bowers & Wilkins Diamond",
+      "title_en": "Bowers & Wilkins High End Sound System",
+      "description": "Флагманская акустика с алмазными твитерами и подсвечиваемыми металлическими сетками динамиков (до 1500 Вт). Один из главных маркеров богатой комплектации."
+    },
+    {
+      "s_code": "S688A",
+      "air_code": "0688",
+      "category": "audio",
+      "title_ru": "Аудиосистема Harman/Kardon",
+      "title_en": "Harman/Kardon Surround Sound System",
+      "description": "Опциональная объёмная акустика Harman/Kardon (обычно 16 динамиков и усилитель 464–600 Вт). Часто подделывают накладками — проверяйте по AIR."
+    },
+    {
+      "s_code": "S676A",
+      "air_code": "0676",
+      "category": "audio",
+      "title_ru": "Аудиосистема HiFi",
+      "title_en": "HiFi Speaker System",
+      "description": "Средний уровень штатной музыки BMW (выше базовой стереосистемы, ниже Harman/Kardon)."
+    },
+    {
+      "s_code": "S610A",
+      "air_code": "0610",
+      "category": "audio",
+      "title_ru": "Проекционный дисплей (Head-Up Display)",
+      "title_en": "Head-Up Display",
+      "description": "Цветная проекция скорости, навигации и знаков прямо на лобовое стекло. Важно: при замене лобового требуется стекло под HUD."
+    },
+    {
+      "s_code": "S6U3A",
+      "air_code": "06U3",
+      "category": "audio",
+      "title_ru": "BMW Live Cockpit Professional",
+      "title_en": "BMW Live Operating Area Professional",
+      "description": "Полностью цифровая приборная панель + крупный центральный дисплей с навигацией iDrive 7/8/8.5."
+    },
+    {
+      "s_code": "S6U8A",
+      "air_code": "06U8",
+      "category": "audio",
+      "title_ru": "Управление жестами BMW",
+      "title_en": "BMW Gesture Control",
+      "description": "Инфракрасная 3D-камера на потолке для регулировки громкости и ответа на звонки взмахом руки."
+    },
+    {
+      "s_code": "S6CPA",
+      "air_code": "06CP",
+      "category": "audio",
+      "title_ru": "Подготовка под Apple CarPlay",
+      "title_en": "Apple CarPlay Preparation",
+      "description": "Заводская поддержка беспроводного Apple CarPlay (на свежих G-сериях также входит в пакет Connected Professional S6C4)."
+    },
+    {
+      "s_code": "S6NWA",
+      "air_code": "06NW",
+      "category": "audio",
+      "title_ru": "Беспроводная зарядка смартфона",
+      "title_en": "Telephony with Wireless Charging",
+      "description": "Индукционная площадка зарядки в центральной консоли и улучшенная антенна сотовой связи."
+    },
+    {
+      "s_code": "S6FHA",
+      "air_code": "06FH",
+      "category": "audio",
+      "title_ru": "Мультимедиа для задних пассажиров Professional",
+      "title_en": "Rear-Cabin Entertainment Professional",
+      "description": "Два сенсорных монитора на спинках передних кресел с независимым управлением медиа и навигацией."
+    },
+    {
+      "s_code": "S322A",
+      "air_code": "0322",
+      "category": "comfort",
+      "title_ru": "Комфортный бесключевой доступ",
+      "title_en": "Comfort Access System",
+      "description": "Открытие/закрытие дверей без нажатия кнопок на ключе и открытие багажника взмахом ноги. Сверяйте исправность всех ручек."
+    },
+    {
+      "s_code": "S323A",
+      "air_code": "0323",
+      "category": "comfort",
+      "title_ru": "Автодоводчики дверей",
+      "title_en": "Soft-Close Automatic Doors",
+      "description": "Плавное бесшумное дотягивание всех четырёх дверей («присоски»). Одна из самых востребованных опций на 5, 7, X5, X6 и X7."
+    },
+    {
+      "s_code": "S456A",
+      "air_code": "0456",
+      "category": "comfort",
+      "title_ru": "Комфортные передние сиденья с памятью",
+      "title_en": "Comfort Seat with Memory",
+      "description": "Фирменные «ломающиеся» комфортные кресла BMW с регулировкой верхней части спинки, боковой поддержки и подголовников."
+    },
+    {
+      "s_code": "S453A",
+      "air_code": "0453",
+      "category": "comfort",
+      "title_ru": "Активная вентиляция передних сидений",
+      "title_en": "Climate-Controlled Seats, Front",
+      "description": "Обдув передних кресел через перфорированную кожу — значительно повышает комфорт летом и цену авто на вторичке."
+    },
+    {
+      "s_code": "S4T7A",
+      "air_code": "04T7",
+      "category": "comfort",
+      "title_ru": "Массаж передних сидений",
+      "title_en": "Massage Function Front",
+      "description": "Встроенный пневматический массаж с 8 программами для водителя и переднего пассажира."
+    },
+    {
+      "s_code": "S481A",
+      "air_code": "0481",
+      "category": "comfort",
+      "title_ru": "Спортивные передние сиденья",
+      "title_en": "Sports Seat",
+      "description": "Кресла с развитой боковой поддержкой и выдвижной подколенной опорой (промежуточный уровень между базовыми и S456A)."
+    },
+    {
+      "s_code": "S4A2A",
+      "air_code": "04A2",
+      "category": "comfort",
+      "title_ru": "Хрустальная отделка CraftedClarity",
+      "title_en": "Glass Application CraftedClarity",
+      "description": "Селектор АКПП, шайба iDrive, кнопка Start/Stop и регулятор громкости из огранённого стекла (часто ставят китайскую реплику — проверяйте в AIR)."
+    },
+    {
+      "s_code": "S4M5A",
+      "air_code": "04M5",
+      "category": "comfort",
+      "title_ru": "Кожаная панель приборов Individual",
+      "title_en": "Individual Leather-Covered Dashboard",
+      "description": "Отделка верхней части торпедо и верхних карт дверей натуральной кожей с контрастной прострочкой."
+    },
+    {
+      "s_code": "S4URA",
+      "air_code": "04UR",
+      "category": "comfort",
+      "title_ru": "Атмосферная подсветка салона",
+      "title_en": "Ambient Interior Light",
+      "description": "Многоцветная контурная LED-подсветка торпедо, дверей и пространства для ног."
+    },
+    {
+      "s_code": "S44AA",
+      "air_code": "044A",
+      "category": "comfort",
+      "title_ru": "Термоподстаканники (подогрев и охлаждение)",
+      "title_en": "Cup Holder Temperature-Adjustable",
+      "description": "Подстаканники на центральной консоли с переключением режима подогрева (красный) и охлаждения (синий) напитков."
+    },
+    {
+      "s_code": "S4UBA",
+      "air_code": "04UB",
+      "category": "comfort",
+      "title_ru": "Третий ряд сидений (7 мест)",
+      "title_en": "3rd Seat Row",
+      "description": "Заводской 7-местный салон на BMW X5 (F15/G05) — обычно комплектуется пневмоподвеской и дополнительным контуром кондиционера."
+    },
+    {
+      "s_code": "S248A",
+      "air_code": "0248",
+      "category": "winter",
+      "title_ru": "Обогрев рулевого колеса",
+      "title_en": "Steering Wheel Heater",
+      "description": "Критичная зимняя опция для РФ — особенно внимательно проверяйте её наличие у машин из Германии, Кореи, США и ОАЭ."
+    },
+    {
+      "s_code": "S494A",
+      "air_code": "0494",
+      "category": "winter",
+      "title_ru": "Подогрев передних сидений",
+      "title_en": "Seat Heating Driver/Passenger",
+      "description": "Трёхступенчатый подогрев кресел водителя и переднего пассажира (на авто из ОАЭ и южных штатов США может отсутствовать!)."
+    },
+    {
+      "s_code": "S4HAA",
+      "air_code": "04HA",
+      "category": "winter",
+      "title_ru": "Подогрев передних и задних сидений",
+      "title_en": "Seat Heating, Front and Rear",
+      "description": "Заводской подогрев обоих рядов сидений."
+    },
+    {
+      "s_code": "S4HBA",
+      "air_code": "04HB",
+      "category": "winter",
+      "title_ru": "Пакет «Тепловой комфорт» спереди",
+      "title_en": "Heat Comfort Package, Front",
+      "description": "Подогрев центрального и дверных подлокотников, рулевого колеса и передних сидений одновременно."
+    },
+    {
+      "s_code": "S536A",
+      "air_code": "0536",
+      "category": "winter",
+      "title_ru": "Автономный отопитель Webasto",
+      "title_en": "Auxiliary Heating",
+      "description": "Заводской предпусковой подогреватель салона и охлаждающей жидкости с таймером и управлением с ключа Display Key."
+    },
+    {
+      "s_code": "S4NBA",
+      "air_code": "04NB",
+      "category": "winter",
+      "title_ru": "4-зонный автоматический климат-контроль",
+      "title_en": "Automatic Air Conditioning 4-Zone Control",
+      "description": "Отдельный блок климата с регулировкой температуры и дефлекторами в стойках для пассажиров второго ряда."
+    },
+    {
+      "s_code": "S842A",
+      "air_code": "0842",
+      "category": "winter",
+      "title_ru": "Исполнение для стран с холодным климатом",
+      "title_en": "Cold-Climate Version",
+      "description": "Усиленный АКБ, обогрев вентиляции картерных газов (КВКГ), расширенные настройки прогрева — важный плюс для зимней эксплуатации в РФ."
+    },
+    {
+      "s_code": "S823A",
+      "air_code": "0823",
+      "category": "winter",
+      "title_ru": "Исполнение для стран с жарким климатом",
+      "title_en": "Hot-Climate Version",
+      "description": "Усиленное охлаждение и кондиционер (машины для ОАЭ, Ближнего Востока, юга США/Кореи). Повод перепроверить наличие зимних обогревов."
+    },
+    {
+      "s_code": "S8KMA",
+      "air_code": "08KM",
+      "category": "service",
+      "title_ru": "Интервал замены масла 12 000 км / 12 мес.",
+      "title_en": "Oil Service Interval 12,000 km / 12 Months",
+      "description": "Сокращённый регламент ТО (типичен для России, Кореи и ряда рынков с тяжёлыми условиями). Хороший знак для ресурса двигателя."
+    },
+    {
+      "s_code": "S8KAA",
+      "air_code": "08KA",
+      "category": "service",
+      "title_ru": "Интервал замены масла 30 000 км / 24 мес.",
+      "title_en": "Oil Service Interval 24 Months / 30,000 km",
+      "description": "Европейский регламент LongLife. У машин из Германии с этим кодом обязательно проверяйте в AIR, как часто реально менялось масло."
+    },
+    {
+      "s_code": "S8KLA",
+      "air_code": "08KL",
+      "category": "service",
+      "title_ru": "Интервал замены масла 15 000 км / 12 мес.",
+      "title_en": "Oil Service Interval 15,000 km / 12 Months",
+      "description": "Средний заводской регламент замены моторного масла (встречается на ряде бензиновых и американских/азиатских версий)."
+    },
+    {
+      "s_code": "S8LRA",
+      "air_code": "08LR",
+      "category": "service",
+      "title_ru": "Российская локализация (код рынка РФ)",
+      "title_en": "Country Control Russia 10323",
+      "description": "Указывает, что автомобиль изначально произведён и сертифицирован для официальной поставки в Россию."
+    },
+    {
+      "s_code": "S8AAA",
+      "air_code": "08AA",
+      "category": "service",
+      "title_ru": "Исполнение для китайского рынка",
+      "title_en": "China Version",
+      "description": "Автомобиль выпущен для внутреннего рынка КНР (часто в паре с VIN на LBV или импортом в Китай). Потребуется русификация мультимедиа."
+    },
+    {
+      "s_code": "S802A",
+      "air_code": "0802",
+      "category": "service",
+      "title_ru": "Исполнение для Южной Кореи",
+      "title_en": "National Version Korea",
+      "description": "Машина выпущена для дилерской сети Южной Кореи (корейский язык, частоты радио, карты). Дилерские ТО в Корее видны в BMW AIR."
+    },
+    {
+      "s_code": "S7NHA",
+      "air_code": "07NH",
+      "category": "service",
+      "title_ru": "Пакет BMW Service Inclusive (5 лет / 100 тыс. км)",
+      "title_en": "BMW Service Inclusive 5/100",
+      "description": "Предоплаченный дилерский сервисный контракт BSI. Машины с таким кодом почти всегда проходили плановые ТО строго у официального дилера."
+    },
+    {
+      "s_code": "S7CGA",
+      "air_code": "07CG",
+      "category": "service",
+      "title_ru": "Пакет BMW Repair Inclusive (3 года / 200 тыс. км)",
+      "title_en": "BMW Repair Inclusive 3/200",
+      "description": "Расширенная заводская гарантия на ремонт узлов и агрегатов — дополнительный индикатор прозрачной дилерской истории."
+    }
+  ]
+}

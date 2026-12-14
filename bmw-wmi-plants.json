@@ -1,0 +1,156 @@
+{
+  "source": "https://airbmw.ru/zavody-bmw-po-vin",
+  "wmi": [
+    {
+      "code": "WBA",
+      "division": "BMW AG",
+      "country": "Germany",
+      "notes": "Passenger cars"
+    },
+    {
+      "code": "WBS",
+      "division": "BMW M GmbH",
+      "country": "Germany",
+      "notes": "M2/M3/M4/M5/M8"
+    },
+    {
+      "code": "WBY",
+      "division": "BMW i",
+      "country": "Germany",
+      "notes": "Electric models (iX, i4, i3)"
+    },
+    {
+      "code": "WBX",
+      "division": "BMW AG",
+      "country": "Germany",
+      "notes": "SAV / crossover models"
+    },
+    {
+      "code": "5UX",
+      "division": "BMW Manufacturing Co.",
+      "country": "USA",
+      "notes": "Spartanburg plant (X3–X7, XM)"
+    },
+    {
+      "code": "5YM",
+      "division": "BMW M (USA)",
+      "country": "USA",
+      "notes": "X3 M, X4 M, X5 M, X6 M"
+    },
+    {
+      "code": "4US",
+      "division": "BMW Manufacturing Co.",
+      "country": "USA",
+      "notes": "USA passenger models"
+    },
+    {
+      "code": "LBV",
+      "division": "BMW Brilliance",
+      "country": "China",
+      "notes": "Shenyang plant (320Li, 530Li, X3, iX3, X5 Li)"
+    },
+    {
+      "code": "X4X",
+      "division": "Avtotor",
+      "country": "Russia",
+      "notes": "Kaliningrad SKD assembly"
+    },
+    {
+      "code": "3MW",
+      "division": "BMW Plant San Luis Potosi",
+      "country": "Mexico",
+      "notes": "3 Series G20, 2 Series G42"
+    },
+    {
+      "code": "WMW",
+      "division": "MINI",
+      "country": "UK / Netherlands / Germany",
+      "notes": "MINI Cooper / Countryman / Clubman"
+    },
+    {
+      "code": "SCA",
+      "division": "Rolls-Royce Motor Cars",
+      "country": "UK",
+      "notes": "Goodwood (Cullinan, Ghost, Wraith, Dawn, Spectre)"
+    },
+    {
+      "code": "WB1",
+      "division": "BMW Motorrad",
+      "country": "Germany",
+      "notes": "Motorcycles"
+    }
+  ],
+  "plants_11th_digit": [
+    {
+      "codes": [
+        "A",
+        "F",
+        "K"
+      ],
+      "plant": "Munich (Werk München)",
+      "country": "Germany"
+    },
+    {
+      "codes": [
+        "B",
+        "C",
+        "D",
+        "G"
+      ],
+      "plant": "Dingolfing (Werk Dingolfing)",
+      "country": "Germany"
+    },
+    {
+      "codes": [
+        "E",
+        "J",
+        "P"
+      ],
+      "plant": "Regensburg (Werk Regensburg)",
+      "country": "Germany"
+    },
+    {
+      "codes": [
+        "V"
+      ],
+      "plant": "Leipzig (Werk Leipzig)",
+      "country": "Germany"
+    },
+    {
+      "codes": [
+        "L",
+        "9"
+      ],
+      "plant": "Spartanburg",
+      "country": "USA"
+    },
+    {
+      "codes": [
+        "M"
+      ],
+      "plant": "Shenyang (BMW Brilliance)",
+      "country": "China"
+    },
+    {
+      "codes": [
+        "8"
+      ],
+      "plant": "San Luis Potosi",
+      "country": "Mexico"
+    },
+    {
+      "codes": [
+        "N"
+      ],
+      "plant": "Rosslyn",
+      "country": "South Africa"
+    },
+    {
+      "codes": [
+        "W"
+      ],
+      "plant": "Graz (Magna Steyr)",
+      "country": "Austria"
+    }
+  ]
+}
